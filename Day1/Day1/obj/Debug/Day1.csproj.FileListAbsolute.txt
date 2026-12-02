@@ -1,0 +1,11 @@
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\bin\Debug\Day1.exe.config
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\bin\Debug\Day1.exe
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\bin\Debug\Day1.pdb
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.csproj.AssemblyReference.cache
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.Form1.resources
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.Properties.Resources.resources
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.csproj.GenerateResource.cache
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.csproj.CoreCompileInputs.cache
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.exe
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.pdb
+C:\Users\steph\source\repos\AdventOfCode\Day1\Day1\obj\Debug\Day1.exe.config
