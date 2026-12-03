@@ -21,7 +21,7 @@ namespace Day1
         {
 
             Dictionary<long, long> myDictionary = new Dictionary<long, long>();
-            foreach (string line in textBox1.Text.Trim().Split('\n'))
+            foreach (string line in txtInput.Text.Trim().Split('\n'))
             {
                 if (myDictionary.ContainsKey(long.Parse(line.Trim())))
                 {
@@ -33,11 +33,16 @@ namespace Day1
             }
 
             var top3 = (from n in myDictionary.ToList() orderby n.Value descending select n).Take(3).ToList();
-            
+
+            var bottom3 = (from n in myDictionary.ToList() orderby n.Value ascending select n).Take(3).ToList();
+
             var value = (top3[0].Key * top3[1].Key) * top3[2].Key;
 
-            textBox2.Text = "top3[0].Key = " + top3[0].Key + " top3[1].Key = " + top3[1].Key + " top3[2].Key = " + top3[2].Key + " " + value.ToString();
+            var value2 = (bottom3[0].Key * bottom3[1].Key) * bottom3[2].Key;
 
+            txtSolution1.Text = "top3[0].Key = " + top3[0].Key + " top3[1].Key = " + top3[1].Key + " top3[2].Key = " + top3[2].Key + " answer =" + value.ToString();
+
+            txtSolution2.Text = "bottom3[0].Key = " + bottom3[0].Key + " bottom3[1].Key = " + bottom3[1].Key + " bottom3[2].Key = " + bottom3[2].Key + " answer" + value.ToString();
 
         }
 
