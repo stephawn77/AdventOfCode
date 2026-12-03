@@ -40,9 +40,6 @@ namespace AdventOfCodeUI
                 default:
                     txtInput.Text = "Not implemented yet!!!";
                     break;
-
-
-
             }
 
         }
@@ -58,6 +55,10 @@ namespace AdventOfCodeUI
                 case 2:
                     txtSolution1.Text = day2.runSolutionOne();
                     txtSolution2.Text = day2.runSolutionTwo();
+                    break;
+                case 3:
+                    txtSolution1.Text = day3.runSolutionOne();
+                    txtSolution2.Text = day3.runSolutionTwo();
                     break;
                 default:
                     txtInput.Text = "Not implemented yet!!!";

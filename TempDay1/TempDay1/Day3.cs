@@ -154,12 +154,12 @@ namespace Days
 
         public string runSolutionOne()
         {
-            
+            return "haven't Started";
         }
 
         public string runSolutionTwo()
         {
-           
+            return "haven't Started";
         }
 
         
