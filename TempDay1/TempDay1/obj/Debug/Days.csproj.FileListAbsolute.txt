@@ -1,0 +1,6 @@
+C:\Users\steph\source\repos\AdventOfCode\TempDay1\TempDay1\bin\Debug\TempDay1.dll
+C:\Users\steph\source\repos\AdventOfCode\TempDay1\TempDay1\bin\Debug\TempDay1.pdb
+C:\Users\steph\source\repos\AdventOfCode\TempDay1\TempDay1\obj\Debug\Days.csproj.AssemblyReference.cache
+C:\Users\steph\source\repos\AdventOfCode\TempDay1\TempDay1\obj\Debug\Days.csproj.CoreCompileInputs.cache
+C:\Users\steph\source\repos\AdventOfCode\TempDay1\TempDay1\obj\Debug\TempDay1.dll
+C:\Users\steph\source\repos\AdventOfCode\TempDay1\TempDay1\obj\Debug\TempDay1.pdb

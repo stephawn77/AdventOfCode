@@ -46,6 +46,7 @@
             this.txtInput.Size = new System.Drawing.Size(628, 304);
             this.txtInput.TabIndex = 0;
             this.txtInput.Text = resources.GetString("txtInput.Text");
+            this.txtInput.TextChanged += new System.EventHandler(this.txtInput_TextChanged);
             // 
             // txtSolution1
             // 
@@ -53,6 +54,7 @@
             this.txtSolution1.Name = "txtSolution1";
             this.txtSolution1.Size = new System.Drawing.Size(631, 20);
             this.txtSolution1.TabIndex = 1;
+            this.txtSolution1.TextChanged += new System.EventHandler(this.txtSolution1_TextChanged);
             // 
             // label1
             // 
@@ -62,6 +64,7 @@
             this.label1.Size = new System.Drawing.Size(51, 13);
             this.label1.TabIndex = 2;
             this.label1.Text = "Output 1:";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
             // 
@@ -71,6 +74,7 @@
             this.label2.Size = new System.Drawing.Size(31, 13);
             this.label2.TabIndex = 3;
             this.label2.Text = "Input";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // button1
             // 
@@ -90,6 +94,7 @@
             this.label3.Size = new System.Drawing.Size(51, 13);
             this.label3.TabIndex = 6;
             this.label3.Text = "Output 2:";
+            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
             // txtSolution2
             // 
@@ -97,6 +102,7 @@
             this.txtSolution2.Name = "txtSolution2";
             this.txtSolution2.Size = new System.Drawing.Size(631, 20);
             this.txtSolution2.TabIndex = 5;
+            this.txtSolution2.TextChanged += new System.EventHandler(this.txtSolution2_TextChanged);
             // 
             // Form1
             // 

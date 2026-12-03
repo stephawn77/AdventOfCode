@@ -1,0 +1,14 @@
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\bin\Debug\AdventOfCodeUI.exe.config
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\bin\Debug\AdventOfCodeUI.exe
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\bin\Debug\AdventOfCodeUI.pdb
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.csproj.AssemblyReference.cache
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.Form1.resources
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.Properties.Resources.resources
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.csproj.GenerateResource.cache
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.csproj.CoreCompileInputs.cache
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.exe
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.pdb
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOfCodeUI.exe.config
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\bin\Debug\TempDay1.dll
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\bin\Debug\TempDay1.pdb
+C:\Users\steph\source\repos\AdventOfCode\AdventOfCodeUI\AdventOfCodeUI\obj\Debug\AdventOf.DB631F9D.Up2Date
