@@ -57,7 +57,7 @@ namespace AdventOfCodeUI
                     txtSolution2.Text = day2.runSolutionTwo();
                     break;
                 case 3:
-                    txtSolution1.Text = day3.runSolutionOne();
+                    txtSolution1.Text = day3.RunSolutionOne();
                     txtSolution2.Text = day3.runSolutionTwo();
                     break;
                 default:
