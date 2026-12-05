@@ -10,16 +10,80 @@ using System.Threading.Tasks;
 namespace Days
 {
     public class Day3
+
     {
-       
-        string mytestinput = ".#..#\r\n" +
+
+        static string mytestinput1 = "#...#\r\n" +
+                        ".....\r\n" +
+                        ".....\r\n" +
+                        ".....\r\n" +
+                        "#...#";
+
+        static string mytestinput2 = ".#..#\r\n" +
                         ".....\r\n" +
                         ".....\r\n" +
                         ".#..#\r\n" +
                         ".....";
 
+        static string mytestinput3 = ".....\r\n" +
+                        ".....\r\n" +
+                        ".##..\r\n" +
+                        ".##..\r\n" +
+                        ".....";
+        //2,1
+        //2,2
+        //3,1
+        //3,2
+        
+        static string mytestinput4 = "#.###\r\n" +
+                        ".##.#\r\n" +
+                        "##.##\r\n" +
+                        ".#.#.\r\n" +
+                        ".##.#";
 
-        String input = ".....#...................................#................##.......................#........#..........#.............#...#...................\r\n" +
+
+        static string mytestinput5 = "#..#\r\n" +
+                        ".##.\r\n" +
+                        ".##.\r\n" +
+                        "#..#";
+
+        static string mytestinput6 = "#...#\r\n" +
+                        ".....\r\n" +
+                        "..#.#\r\n" +
+                        ".....\r\n" +
+                        "#.#.#";
+        static string mytestinput7 = "#...#..\r\n" +
+                        ".......\r\n" +
+                        "..#...#\r\n" +
+                        ".......\r\n" +
+                        "#...#..\r\n" +
+                        ".......\r\n" +
+                        "..#...#";
+
+        
+        static string mytestinput8 = ".##..\r\n" +
+                        ".##.#\r\n" +
+                        ".....\r\n" +
+                        "#.##.\r\n" +
+                        "..##.";
+        
+        static string mytestinput9 = "#.#.#\r\n" +
+                        ".....\r\n" +
+                        "#.#.#\r\n" +
+                        ".....\r\n" +
+                        "#.#.#";
+
+        static string mytestinput10 = "#####\r\n" +
+                        "#####\r\n" +
+                        "#####\r\n" +
+                        "#####\r\n" +
+                        "#####";
+
+
+        
+
+
+        static string input = ".....#...................................#................##.......................#........#..........#.............#...#...................\r\n" +
             "..................#...#...................#......#.#.........................#......................#...................#................#...\r\n"  +
             "......................................................................................#.............#........................................\r\n" +
             ".#.........#.............................#......#.................#.............#......##.......................................#.....#.....#\r\n" +
@@ -160,13 +224,17 @@ namespace Days
             "..................#..#.............................#..........#..................................................#..##.#.....................\r\n" +
             "................................................#..............................................#...#........#.......#.......#................\r\n" +
             "...........................................#.........................#.............................#............#...............#..#.........";
+
+        string mytestinput = input;
         
-        
+        string myRotateInput = mytestinput1;
+
         List<List<string>> grid = new List<List<string>>();
         public String showInput() { return mytestinput; }
 
         public string RunSolutionOne()
         {
+
             GridInfo myGridsInfo = new GridInfo();
             myGridsInfo.Grid = CreateGrid(mytestinput);
             myGridsInfo.CurrentPostion = new Cooridinates(0, 0);
@@ -180,11 +248,22 @@ namespace Days
                     if (myGridsInfo.Grid[row][col] == "#")
                     {
                         //found potential Top left corner
-                        for (int i = myGridsInfo.CurrentPostion.colNumber + 1; i < myGridsInfo.MaxColumn; i++)
+                        int newstart = (myGridsInfo.CurrentPostion.colNumber + 1);
+                        for (int distance = 1; distance < (myGridsInfo.MaxColumn - col); distance++)
                         {                            
-                            if ((row + i) < myGridsInfo.MaxRows && (col + i) < myGridsInfo.MaxColumn)
+                            if ((row + distance) < myGridsInfo.MaxRows && (col + distance) < myGridsInfo.MaxColumn)
                             {
-                                if (myGridsInfo.Grid[row][i] == "#" && myGridsInfo.Grid[i][col] == "#" & myGridsInfo.Grid[row + i][col + i] == "#")
+                                //upper left corner 
+                                //upper right corner 
+                                //lower left corner 
+                                //lower right corner 
+                                //2,1
+                                //2,2
+                                //3,1
+                                //3,2
+                                int updatedRow = row + distance;
+                                int updatedCol = col + distance;
+                                if (myGridsInfo.Grid[row][updatedCol] == "#" && myGridsInfo.Grid[updatedRow][col] == "#" & myGridsInfo.Grid[updatedRow][updatedCol] == "#")
                                 {
                                     myGridsInfo.numberOfSquares++;
                                 }
